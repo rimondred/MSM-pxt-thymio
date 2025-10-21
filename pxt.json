@@ -6,7 +6,7 @@
     "license": "LGPL-3.0",
     "files": [
         "README.md",
-        "thymio.ts",
+        "thymio-scratch-protocol.ts",
         "enums.d.ts"
     ],
     "testFiles": [
