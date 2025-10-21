@@ -1,0 +1,57 @@
+{
+  "thymio|block": "Thymio",
+  
+  "thymio.connect|block": "connecter à Thymio | URL %url | mot de passe %pass",
+  "thymio.isConnected|block": "Thymio connecté?",
+  "thymio.disconnect|block": "déconnecter Thymio",
+  
+  "thymio.setMotorSpeeds|block": "régler moteurs | gauche %left | droite %right",
+  "thymio.moveForward|block": "avancer | vitesse %speed",
+  "thymio.moveBackward|block": "reculer | vitesse %speed",
+  "thymio.turnLeft|block": "tourner à gauche | vitesse %speed",
+  "thymio.turnRight|block": "tourner à droite | vitesse %speed",
+  "thymio.stopMotors|block": "arrêter les moteurs",
+  
+  "thymio.setTopLed|block": "régler LED dessus | R %red | V %green | B %blue",
+  "thymio.setBottomLed|block": "régler LED dessous | R %red | V %green | B %blue",
+  "thymio.setCircleLeds|block": "régler LEDs circulaires | %l0 %l1 %l2 %l3 %l4 %l5 %l6 %l7",
+  "thymio.ledsOff|block": "éteindre toutes les LEDs",
+  
+  "thymio.readProximity|block": "capteur proximité %sensor",
+  "thymio.readGround|block": "capteur sol %sensor",
+  
+  "thymio.buttonCenterPressed|block": "bouton centre pressé?",
+  "thymio.buttonForwardPressed|block": "bouton avant pressé?",
+  "thymio.buttonBackwardPressed|block": "bouton arrière pressé?",
+  "thymio.buttonLeftPressed|block": "bouton gauche pressé?",
+  "thymio.buttonRightPressed|block": "bouton droite pressé?",
+  "thymio.tapDetected|block": "tapement détecté?",
+  "thymio.noiseDetected|block": "bruit détecté?",
+  
+  "thymio.ProximitySensor.Left|block": "gauche",
+  "thymio.ProximitySensor.FrontLeft|block": "avant-gauche",
+  "thymio.ProximitySensor.Center|block": "centre",
+  "thymio.ProximitySensor.FrontRight|block": "avant-droite",
+  "thymio.ProximitySensor.Right|block": "droite",
+  "thymio.ProximitySensor.BackLeft|block": "arrière-gauche",
+  "thymio.ProximitySensor.BackRight|block": "arrière-droite",
+  
+  "thymio.GroundSensor.Left|block": "gauche",
+  "thymio.GroundSensor.Right|block": "droite",
+  
+  "thymio.Button.Center|block": "centre",
+  "thymio.Button.Forward|block": "avant",
+  "thymio.Button.Backward|block": "arrière",
+  "thymio.Button.Left|block": "gauche",
+  "thymio.Button.Right|block": "droite",
+  
+  "thymio.LEDColor.Red|block": "rouge",
+  "thymio.LEDColor.Green|block": "vert",
+  "thymio.LEDColor.Blue|block": "bleu",
+  "thymio.LEDColor.Yellow|block": "jaune",
+  "thymio.LEDColor.Cyan|block": "cyan",
+  "thymio.LEDColor.Magenta|block": "magenta",
+  "thymio.LEDColor.White|block": "blanc",
+  "thymio.LEDColor.Off|block": "éteint"
+}
+

@@ -1,0 +1,24 @@
+{
+    "name": "thymio",
+    "version": "2.0.0",
+    "description": "Thymio robot extension for micro:bit - Compatible with Thymio II robot via WebSocket connection",
+    "author": "Adapted from Pollen Robotics Scratch 3.0 extension",
+    "license": "LGPL-3.0",
+    "files": [
+        "README.md",
+        "thymio.ts",
+        "enums.d.ts"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "public": true,
+    "dependencies": {
+        "core": "file:../core"
+    },
+    "icon": "./icon.png",
+    "supportedTargets": [
+        "microbit"
+    ]
+}
+

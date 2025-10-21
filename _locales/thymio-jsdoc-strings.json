@@ -1,0 +1,57 @@
+{
+  "thymio": "Extension pour contrôler le robot Thymio II",
+  
+  "thymio.connect": "Se connecter au robot Thymio via WebSocket",
+  "thymio.connect|param|url": "URL WebSocket du TDM (défaut: ws://127.0.0.1:8597)",
+  "thymio.connect|param|pass": "Mot de passe optionnel pour la connexion",
+  
+  "thymio.isConnected": "Vérifie si le Thymio est connecté",
+  "thymio.disconnect": "Déconnecte le robot Thymio",
+  
+  "thymio.setMotorSpeeds": "Règle la vitesse des moteurs gauche et droit",
+  "thymio.setMotorSpeeds|param|left": "Vitesse du moteur gauche (-400 à 400)",
+  "thymio.setMotorSpeeds|param|right": "Vitesse du moteur droit (-400 à 400)",
+  
+  "thymio.moveForward": "Fait avancer le robot",
+  "thymio.moveForward|param|speed": "Vitesse de déplacement (0 à 400)",
+  
+  "thymio.moveBackward": "Fait reculer le robot",
+  "thymio.moveBackward|param|speed": "Vitesse de déplacement (0 à 400)",
+  
+  "thymio.turnLeft": "Fait tourner le robot à gauche",
+  "thymio.turnLeft|param|speed": "Vitesse de rotation (0 à 400)",
+  
+  "thymio.turnRight": "Fait tourner le robot à droite",
+  "thymio.turnRight|param|speed": "Vitesse de rotation (0 à 400)",
+  
+  "thymio.stopMotors": "Arrête tous les moteurs",
+  
+  "thymio.setTopLed": "Règle la couleur de la LED du dessus",
+  "thymio.setTopLed|param|red": "Intensité rouge (0 à 32)",
+  "thymio.setTopLed|param|green": "Intensité verte (0 à 32)",
+  "thymio.setTopLed|param|blue": "Intensité bleue (0 à 32)",
+  
+  "thymio.setBottomLed": "Règle la couleur des LEDs du dessous",
+  "thymio.setBottomLed|param|red": "Intensité rouge (0 à 32)",
+  "thymio.setBottomLed|param|green": "Intensité verte (0 à 32)",
+  "thymio.setBottomLed|param|blue": "Intensité bleue (0 à 32)",
+  
+  "thymio.setCircleLeds": "Règle les 8 LEDs circulaires autour du robot",
+  "thymio.ledsOff": "Éteint toutes les LEDs du robot",
+  
+  "thymio.readProximity": "Lit la valeur d'un capteur de proximité (0-6)",
+  "thymio.readProximity|param|sensor": "Position du capteur (0=gauche, 1=avant-gauche, 2=centre, 3=avant-droite, 4=droite, 5=arrière-gauche, 6=arrière-droite)",
+  
+  "thymio.readGround": "Lit la valeur d'un capteur de sol",
+  "thymio.readGround|param|sensor": "Capteur (0=gauche, 1=droite)",
+  
+  "thymio.buttonCenterPressed": "Vérifie si le bouton centre est pressé",
+  "thymio.buttonForwardPressed": "Vérifie si le bouton avant est pressé",
+  "thymio.buttonBackwardPressed": "Vérifie si le bouton arrière est pressé",
+  "thymio.buttonLeftPressed": "Vérifie si le bouton gauche est pressé",
+  "thymio.buttonRightPressed": "Vérifie si le bouton droite est pressé",
+  
+  "thymio.tapDetected": "Vérifie si un tapement a été détecté sur le robot",
+  "thymio.noiseDetected": "Vérifie si un bruit a été détecté par le microphone"
+}
+
